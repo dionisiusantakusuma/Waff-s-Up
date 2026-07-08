@@ -161,35 +161,6 @@ Open
 http://127.0.0.1:8000
 ```
 
----
-
-# 📂 Project Structure
-
-```
-Waff-s-Up
-│
-├── app
-├── bootstrap
-├── config
-├── database
-├── images
-│   ├── landing.jpg
-│   ├── navbar.jpg
-│   ├── aboutus.png
-│   ├── menu.png
-│   ├── login.jpg
-│   ├── register.jpg
-│   ├── invoice.jpg
-│   └── admin.jpg
-├── public
-├── resources
-├── routes
-├── storage
-└── README.md
-```
-
----
-
 # 👨‍💻 Author
 
 **Dionisius Antakusuma**
