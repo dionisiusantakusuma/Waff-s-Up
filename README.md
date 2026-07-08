@@ -1,71 +1,69 @@
 # 🧇 Waff's Up
 
-A responsive waffle ordering website developed using **Laravel**, **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**. This project provides an online ordering system where customers can browse menus, place orders, upload QRIS payment proofs, and track order history, while administrators can manage menus, stock, and customer orders.
+A responsive waffle ordering website developed using **Laravel**, **PHP**, **MySQL**, **HTML**, **CSS**, and **JavaScript**. The application enables customers to browse menus, place orders, upload QRIS payment proofs, and track order history, while administrators can manage menus, stock, and customer orders.
 
 ---
 
-## 📸 Website Preview
+# 📸 Website Preview
 
-### Landing Page
+## Landing Page
 
 <p align="center">
   <img src="images/landing.jpg" width="900">
 </p>
 
----
-
-### Navigation Bar
+## Home Page
 
 <p align="center">
-  <img src="images/navbar.jpg" width="900">
+  <img src="images/home.png" width="900">
 </p>
 
----
+## Navigation Bar
 
-### About Us
+<p align="center">
+  <img src="images/navbar.png" width="900">
+</p>
+
+## About Us
 
 <p align="center">
   <img src="images/aboutus.png" width="900">
 </p>
 
----
-
-### Menu
+## Menu
 
 <p align="center">
   <img src="images/menu.png" width="900">
 </p>
 
----
-
-### Login
+## Login
 
 <p align="center">
-  <img src="images/login.jpg" width="700">
+  <img src="images/login.png" width="700">
 </p>
 
----
-
-### Register
+## Register
 
 <p align="center">
-  <img src="images/register.jpg" width="700">
+  <img src="images/register.png" width="700">
 </p>
 
----
-
-### Invoice & Order History
+## Order Page
 
 <p align="center">
-  <img src="images/invoice.jpg" width="900">
+  <img src="images/order.png" width="900">
 </p>
 
----
-
-### Admin Dashboard
+## Invoice & Order History
 
 <p align="center">
-  <img src="images/admin.jpg" width="900">
+  <img src="images/invoice.png" width="900">
+</p>
+
+## Admin Dashboard
+
+<p align="center">
+  <img src="images/admin.png" width="900">
 </p>
 
 ---
@@ -74,10 +72,10 @@ A responsive waffle ordering website developed using **Laravel**, **PHP**, **MyS
 
 ### Customer
 
-- User Registration & Login
-- Browse waffle menu
+- User registration and authentication
+- Browse available waffle menu
 - Shopping cart
-- Place online orders
+- Online ordering
 - QRIS payment upload
 - Order history
 - Invoice generation
@@ -85,7 +83,7 @@ A responsive waffle ordering website developed using **Laravel**, **PHP**, **MyS
 
 ### Administrator
 
-- Admin authentication
+- Secure admin authentication
 - Dashboard overview
 - Order management
 - Payment verification
@@ -111,13 +109,13 @@ A responsive waffle ordering website developed using **Laravel**, **PHP**, **MyS
 
 # 🚀 Installation
 
-Clone this repository
+Clone the repository
 
 ```bash
 git clone https://github.com/dionisiusantakusuma/Waff-s-Up.git
 ```
 
-Move into project directory
+Move into the project directory
 
 ```bash
 cd Waff-s-Up
@@ -129,13 +127,13 @@ Install dependencies
 composer install
 ```
 
-Copy environment file
+Copy the environment file
 
 ```bash
 cp .env.example .env
 ```
 
-Generate application key
+Generate the application key
 
 ```bash
 php artisan key:generate
@@ -143,23 +141,25 @@ php artisan key:generate
 
 Configure your database in the `.env` file.
 
-Run migrations
+Run database migrations
 
 ```bash
 php artisan migrate
 ```
 
-Start development server
+Start the development server
 
 ```bash
 php artisan serve
 ```
 
-Open
+Open your browser and visit:
 
 ```
 http://127.0.0.1:8000
 ```
+
+---
 
 # 👨‍💻 Author
 
@@ -172,4 +172,4 @@ GitHub: https://github.com/dionisiusantakusuma
 
 ---
 
-## ⭐ If you find this project useful, don't forget to give it a star!
+⭐ If you find this project useful, consider giving it a **Star** on GitHub!
