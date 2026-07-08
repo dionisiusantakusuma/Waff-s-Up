@@ -166,5 +166,3 @@ http://127.0.0.1:8000
 **Dionisius Antakusuma**
 
 ---
-
-⭐ If you find this project useful, consider giving it a **Star** on GitHub!
