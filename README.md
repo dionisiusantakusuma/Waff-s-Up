@@ -165,11 +165,6 @@ http://127.0.0.1:8000
 
 **Dionisius Antakusuma**
 
-Fresh Graduate in Informatics Engineering  
-Aspiring Full Stack Developer
-
-GitHub: https://github.com/dionisiusantakusuma
-
 ---
 
 ⭐ If you find this project useful, consider giving it a **Star** on GitHub!
